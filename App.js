@@ -1,6 +1,8 @@
+import 'react-native-gesture-handler';
 import React from 'react';
 import { StyleSheet, View, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import ProfileCard from './Components/ProfileCard';
 
 export default function App() {
   return (
@@ -10,17 +12,17 @@ export default function App() {
           <ProfileCard
             name="Fatih Terim"
             role="Coach"
-            imageSource={require('./assets/fatih.png')}
+            imageSource={require('./assets/fatih.jpg')}
           />
           <ProfileCard
             name="Arda Turan"
             role="Captain"
-            imageSource={require('./assets/arda.png')}
+            imageSource={require('./assets/arda.webp')}
           />
           <ProfileCard
             name="Volkan Demirel"
             role="Goal Keeper"
-            imageSource={require('./assets/volkan.png')}
+            imageSource={require('./assets/volkan.jpg')}
           />
         </View>
       </ScrollView>
