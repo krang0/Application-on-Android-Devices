@@ -1,20 +1,35 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
+import { StyleSheet, View, ScrollView } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={styles.container}>
+      <ScrollView contentContainerStyle={styles.scroll}>
+        <View style={styles.inner}>
+          <ProfileCard
+            name="Fatih Terim"
+            role="Coach"
+            imageSource={require('./assets/fatih.png')}
+          />
+          <ProfileCard
+            name="Arda Turan"
+            role="Captain"
+            imageSource={require('./assets/arda.png')}
+          />
+          <ProfileCard
+            name="Volkan Demirel"
+            role="Goal Keeper"
+            imageSource={require('./assets/volkan.png')}
+          />
+        </View>
+      </ScrollView>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
+  container: { flex: 1, backgroundColor: '#f0f2f5' },
+  scroll: { padding: 20 },
+  inner: { paddingBottom: 40 },
 });
